@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tasty Ice-Cream | Bodakdev, Ahmedabad</title>
+<meta name="claude:search" content="Website for Tasty Ice-Cream, an ice-cream shop in Bodakdev, Ahmedabad. Shows flavours, opening hours (5 pm to 10 pm, Monday to Saturday), address and contact details. Playful pink and cream design.">
+<style>
+:root{--bg:#fff7f0;--card:#ffffff;--ink:#3b2a2a;--muted:#7a6460;--pink:#e8457c;--mint:#2fb59a;--choc:#6b3f2a;--soft:#ffe3ec;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#241a1a;--card:#2f2323;--ink:#fbeee8;--muted:#cdb3ac;--pink:#ff7aa5;--mint:#5fd6bb;--soft:#3d2a31}}
+:root[data-theme="dark"]{--bg:#241a1a;--card:#2f2323;--ink:#fbeee8;--muted:#cdb3ac;--pink:#ff7aa5;--mint:#5fd6bb;--soft:#3d2a31}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Trebuchet MS",serif;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 5%;flex-wrap:wrap;gap:8px}
+.logo{font-weight:700;font-size:1.3rem;color:var(--pink)}
+nav a{margin-left:18px;color:var(--ink);text-decoration:none;font-family:system-ui,sans-serif;font-size:.95rem}
+nav a:hover{color:var(--pink)}
+.hero{text-align:center;padding:48px 5% 56px;background:var(--soft);border-radius:0 0 40px 40px}
+.hero h1{font-size:clamp(2.2rem,7vw,4rem);margin:8px 0;color:var(--pink)}
+.hero p{max-width:520px;margin:0 auto 22px;color:var(--muted)}
+.cone{font-size:4rem}
+.btn{display:inline-block;background:var(--pink);color:#fff;padding:12px 26px;border-radius:30px;text-decoration:none;font-family:system-ui,sans-serif;font-weight:600}
+.btn.alt{background:transparent;color:var(--pink);border:2px solid var(--pink);margin-left:8px}
+section{padding:56px 5%;max-width:1000px;margin:0 auto}
+h2{text-align:center;font-size:2rem;margin:0 0 28px;color:var(--choc)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2{color:var(--pink)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.card{background:var(--card);border-radius:20px;padding:22px;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.card .e{font-size:2.4rem}
+.card h3{margin:6px 0;font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.price{display:inline-block;margin-top:10px;background:var(--soft);color:var(--pink);font-family:system-ui,sans-serif;font-weight:700;font-size:1.1rem;padding:4px 16px;border-radius:20px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.info .card{text-align:left}
+.info a{color:var(--pink);word-break:break-word}
+table{width:100%;border-collapse:collapse;font-family:system-ui,sans-serif;font-size:.95rem}
+td{padding:6px 0;border-bottom:1px dashed var(--muted)}
+td:last-child{text-align:right}
+.closed{color:var(--pink)}
+footer{text-align:center;padding:28px 5%;color:var(--muted);font-family:system-ui,sans-serif;font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">🍦 Tasty Ice-Cream</div>
+  <nav><a href="#flavours">Flavours</a><a href="#visit">Visit</a><a href="#contact">Contact</a></nav>
+</header>
+
+<div class="hero">
+  <div class="cone">🍨</div>
+  <h1>Tasty Ice-Cream</h1>
+  <p>Scoops of happiness, served fresh every evening in Bodakdev, Ahmedabad.</p>
+  <a class="btn" href="#visit">Find Us</a><a class="btn alt" href="tel:+919825009771">Call Now</a>
+</div>
+
+<section id="flavours">
+  <h2>Our Flavours &amp; Prices</h2>
+  <div class="grid">
+    <div class="card"><div class="e">🍦</div><h3>Vanilla</h3><p>A classic that goes with everything.</p><span class="price">₹40</span></div>
+    <div class="card"><div class="e">🥭</div><h3>Mango</h3><p>The taste of summer in every scoop.</p><span class="price">₹50</span></div>
+    <div class="card"><div class="e">🍫</div><h3>Chocolate</h3><p>Rich, creamy and made for chocolate lovers.</p><span class="price">₹60</span></div>
+    <div class="card"><div class="e">🌰</div><h3>Kesar Pista</h3><p>Saffron and pistachio, a true Indian favourite.</p><span class="price">₹65</span></div>
+    <div class="card"><div class="e">🥜</div><h3>Butterscotch</h3><p>Crunchy, caramel-sweet goodness.</p><span class="price">₹70</span></div>
+  </div>
+</section>
+
+<section id="visit">
+  <h2>Visit Us</h2>
+  <div class="info">
+    <div class="card">
+      <h3>🕔 Opening Hours</h3>
+      <table>
+        <tr><td>Monday – Saturday</td><td>5:00 PM – 10:00 PM</td></tr>
+        <tr><td>Sunday</td><td class="closed">Closed</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3>📍 Address</h3>
+      <p>Tasty Ice-Cream<br>Platinum Plaza<br>Bodakdev, Ahmedabad 380054</p>
+      <p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Platinum+Plaza+Bodakdev+Ahmedabad+380054" target="_blank" rel="noopener">Open in Google Maps →</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Get in Touch</h2>
+  <div class="info">
+    <div class="card"><h3>📞 Phone</h3><p><a href="tel:+919825009771">9825009771</a></p></div>
+    <div class="card"><h3>✉️ Email</h3><p><a href="mailto:kananiheer5416@gmail.com">kananiheer5416@gmail.com</a></p></div>
+  </div>
+</section>
+
+<footer>© <span id="y">2026</span> Tasty Ice-Cream · Platinum Plaza, Bodakdev, Ahmedabad</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
